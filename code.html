@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hari Baba MAA Kali Mandir</title>
+<style>
+  body {
+    font-family: 'Arial, sans-serif';
+    background-color: #fff6f0;
+    margin: 0;
+    padding: 0;
+    color: #731a1e;
+  }
+  header {
+    background-color: #b22222;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(178, 34, 34, 0.7);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 1.5px;
+  }
+  header p {
+    margin: 8px 0 0;
+    font-style: italic;
+    font-size: 1.15em;
+    font-weight: 600;
+  }
+  nav {
+    background-color: #d94c47;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 14px;
+    font-weight: bold;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.15em;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: #ffdddd;
+    text-decoration: underline;
+  }
+  .container {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 20px 50px;
+  }
+  h2 {
+    color: #b22222;
+    margin-top: 0;
+    text-align: center;
+  }
+  .welcome-section {
+    background-color: #ffe6e6;
+    text-align: center;
+    padding: 45px 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(178, 34, 34, 0.3);
+    margin-bottom: 40px;
+    font-size: 1.2em;
+    line-height: 1.6;
+  }
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+  .gallery img {
+    width: 300px;
+    max-width: 100%;
+    border: 5px solid #b22222;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(178, 34, 34, 0.4);
+    transition: transform 0.3s ease;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+  .events-section, .donation-section, .contact-section {
+    background-color: #ffe6e6;
+    border-radius: 12px;
+    padding: 35px 25px;
+    margin-bottom: 45px;
+    box-shadow: 0 2px 12px rgba(178, 34, 34, 0.3);
+  }
+  .events-list {
+    list-style-type: none;
+    padding-left: 0;
+    max-width: 600px;
+    margin: auto;
+    font-size: 1.15em;
+    line-height: 1.4;
+  }
+  .events-list li {
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  label {
+    font-weight: 700;
+    font-size: 1.05em;
+    margin-bottom: 6px;
+    color: #7a1418;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    padding: 12px 14px;
+    border: 2px solid #b22222;
+    border-radius: 6px;
+    font-size: 1em;
+    font-family: 'Arial, sans-serif';
+  }
+  textarea {
+    resize: vertical;
+    min-height: 110px;
+  }
+  button {
+    background-color: #b22222;
+    color: white;
+    border: none;
+    padding: 14px 0;
+    font-size: 1.2em;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #7a1418;
+  }
+  .donation-qr {
+    display: block;
+    margin: 20px auto 15px;
+    max-width: 210px;
+    border-radius: 15px;
+    border: 5px solid #b22222;
+    box-shadow: 0 1px 8px rgba(178, 34, 34, 0.5);
+  }
+  .upi-id {
+    font-size: 1.25em;
+    font-weight: 700;
+    color: #b22222;
+    cursor: pointer;
+    user-select: all;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .upi-copy-msg {
+    color: green;
+    text-align: center;
+    margin-top: 12px;
+    font-weight: 600;
+    display: none;
+  }
+  footer {
+    background-color: #b22222;
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  @media (max-width: 720px) {
+    nav {
+      flex-direction: column;
+      gap: 18px;
+    }
+    .gallery {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    .gallery img {
+      width: 90%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hari Baba MAA Kali Mandir</h1>
+  <p>आशीर्वाद और शांति का पवित्र स्थल</p>
+</header>
+
+<nav>
+  <a href="#welcome">होम</a>
+  <a href="#events">कार्यक्रम</a>
+  <a href="#donate">दान करें</a>
+  <a href="#contact">संपर्क करें</a>
+</nav>
+
+<div class="container">
+
+  <section id="welcome" class="welcome-section">
+    <h2>स्वागत है</h2>
+    <p>हरि बाबा माँ काली मंदिर में आपका हार्दिक स्वागत है। यहाँ आप माँ काली के दिव्य आशीर्वाद का अनुभव कर सकते हैं। भक्ति और श्रद्धा के साथ मनाएं हमारे मंदिर के अनुष्ठान, और पाएं शांति एवं सुख।</p>
+  </section>
+
+  <section class="gallery" aria-label="मंदिर की तस्वीरें">
+    <img src="https://i.imgur.com/6BU0UbY.jpg" alt="माँ काली की सुंदर मूर्ति सामने लाल एवं पीले फूलों के साथ" />
+    <img src="https://i.imgur.com/FuIli3Y.jpg" alt="मंदिर के अंदर माँ काली की मूर्ति लाल चोला में" />
+    <img src="https://i.imgur.com/ATcCuEw.jpg" alt="मंदिर के सजीले भाग का नज़ारा जिसमें माँ काली की मूर्ति हो" />
+  </section>
+
+  <section id="events" class="events-section">
+    <h2>आगामी कार्यक्रम</h2>
+    <ul class="events-list">
+      <li><strong>नवरात्रि उत्सव:</strong> 15 अक्टूबर - 24 अक्टूबर 2024</li>
+      <li><strong>दुर्गा पूजा: </strong> 5 नवंबर 2024</li>
+      <li><strong>हरि बाबा की विशेष आरती:</strong> हर सोमवार सुबह 7:00 बजे</li>
+      <li><strong>मंथली भजन संध्या:</strong> हर शनिवार शाम 6:30 बजे</li>
+    </ul>
+  </section>
+
+  <section id="donate" class="donation-section">
+    <h2>दान करें</h2>
+    <p>मंदिर का रखरखाव और धार्मिक कार्यों के लिए आपके दान की आवश्यकता है। कृपया माँ काली के पावन मंदिर की सेवा में सहयोग करें। हम आपका धन्यवाद करते हैं।</p>
+
+    <!-- UPI Donation QR -->
+    <img src="https://chart.googleapis.com/chart?cht=qr&chl=upi://pay?pa=9097303207@ibl&pn=Hari%20Baba%20MAA%20Kali%20Mandir&cu=INR&tn=Donation%20for%20Hari%20Baba%20MAA%20Kali%20Mandir&chs=200x200" alt="UPI QR Code" class="donation-qr" />
+    <div class="upi-id" onclick="copyUPI()" title="UPI ID पर क्लिक करके कॉपी करें">9097303207@ibl</div>
+    <div class="upi-copy-msg" id="upiMsg">UPI ID कॉपी हो गया!</div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>संपर्क करें</h2>
+    <form id="contactForm">
+      <label for="name">नाम *</label>
+      <input type="text" id="name" name="name" required placeholder="आपका नाम" />
+      
+      <label for="email">ईमेल *</label>
+      <input type="email" id="email" name="email" required placeholder="आपका ईमेल" />
+      
+      <label for="message">संदेश *</label>
+      <textarea id="message" name="message" required placeholder="अपना संदेश लिखें"></textarea>
+      
+      <button type="submit">संदेश भेजें</button>
+    </form>
+    <p id="formStatus" style="color: green; text-align:center; display:none; margin-top: 15px;">आपका संदेश सफलतापूर्वक भेजा गया। धन्यवाद!</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2024 Hari Baba MAA Kali Mandir. सर्वाधिकार सुरक्षित।</p>
+</footer>
+
+<script>
+  // UPI copy function
+  function copyUPI() {
+    const upiID = "9097303207@ibl";
+    navigator.clipboard.writeText(upiID).then(() => {
+      const msg = document.getElementById('upiMsg');
+      msg.style.display = 'block';
+      setTimeout(() => { msg.style.display = 'none'; }, 2500);
+    });
+  }
+
+  // Contact form submission simulation
+  const form = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    // You may add back-end integration here for real form submission
+    form.style.display = 'none';
+    formStatus.style.display = 'block';
+  });
+</script>
+
+</body>
+</html>
